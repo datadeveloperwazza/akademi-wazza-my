@@ -19,6 +19,32 @@
           "label": "Muat Turun ↗"
         }
       ],
+      "bonus": [
+        {
+          "name": "Template Kalkulator BMI (5–18 tahun)",
+          "url": "https://docs.google.com/spreadsheets/d/1mcCigO0jd0uiNQuS9778QimFCu4rca6uHILtgYdXVdE/copy",
+          "icon": "📊",
+          "label": "Buat Salinan ↗"
+        },
+        {
+          "name": "Template Habit Tracker",
+          "url": "https://docs.google.com/spreadsheets/d/1eiZYpgFdQcFqxCqBqmoydNK1oI6JQU5TuQmcfngvjWA/copy",
+          "icon": "📊",
+          "label": "Buat Salinan ↗"
+        },
+        {
+          "name": "Template Mutabaah Amal",
+          "url": "https://docs.google.com/spreadsheets/d/19xq08h2x7nCn-C7e_sPKDiz0OTI09V32SLjGzPASbN4/copy",
+          "icon": "📊",
+          "label": "Buat Salinan ↗"
+        },
+        {
+          "name": "Template Jadual Markah",
+          "url": "https://docs.google.com/spreadsheets/d/1zK_p1OPaF0mCh69L5MgBT6Kd2YKjvRo9COFpiS2prX8/copy",
+          "icon": "📊",
+          "label": "Buat Salinan ↗"
+        }
+      ],
       "sections": [
         {
           "title": "Modul 1 - Pengenalan",
